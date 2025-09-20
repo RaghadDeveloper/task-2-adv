@@ -8,6 +8,27 @@
 }
 
 :root {
+  --orange\97: #fff5f0;
+  --orange\95: #ffefe5;
   --orange\90: #ffdecc;
+  --orange\75: #ffae80;
+  --orange\65: #ff8d4d;
   --grey\15: #262626;
+}
+
+.app {
+  position: relative;
+  margin-top: 254px;
+}
+
+@media (max-width: 1600px) {
+  .app {
+    margin-top: 208px;
+  }
+}
+
+@media (max-width: 992px) {
+  .app {
+    margin-top: 215.33px;
+  }
 }
