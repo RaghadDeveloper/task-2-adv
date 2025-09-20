@@ -19,6 +19,7 @@
 .app {
   position: relative;
   margin-top: 254px;
+  background-color: var(--orange\97);
 }
 
 @media (max-width: 1600px) {

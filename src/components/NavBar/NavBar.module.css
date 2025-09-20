@@ -6,6 +6,7 @@
   border: 2px solid var(--grey\15);
   border-radius: 12px;
   overflow: hidden;
+  background-color: white;
 }
 
 .logo {
