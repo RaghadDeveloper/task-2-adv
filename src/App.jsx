@@ -1,6 +1,7 @@
 import Benefits from "./components/Benefits/Benefits";
 import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
+import Testimonials from "./components/Testimonials/Testimonials";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <Header />
       <Hero />
       <Benefits />
+      <Testimonials />
     </div>
   );
 }
