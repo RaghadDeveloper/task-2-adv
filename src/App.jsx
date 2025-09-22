@@ -1,4 +1,5 @@
 import Benefits from "./components/Benefits/Benefits";
+import Faq from "./components/Faq/Faq";
 import Header from "./components/Header/Header";
 import Hero from "./components/Hero/Hero";
 import Testimonials from "./components/Testimonials/Testimonials";
@@ -10,6 +11,7 @@ function App() {
       <Hero />
       <Benefits />
       <Testimonials />
+      <Faq />
     </div>
   );
 }
