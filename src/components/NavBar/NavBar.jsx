@@ -1,6 +1,7 @@
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import styles from "./NavBar.module.css";
 import { useState } from "react";
+import { IoMdClose } from "react-icons/io";
 
 const NavBar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,7 +32,7 @@ const NavBar = () => {
       </div>
 
       <span className={styles.menuIcon} onClick={() => setIsOpen(!isOpen)}>
-        <HiOutlineMenuAlt3 />
+        {isOpen ? <IoMdClose /> : <HiOutlineMenuAlt3 />}
       </span>
     </nav>
   );
