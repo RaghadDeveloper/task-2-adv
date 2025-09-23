@@ -1,0 +1,10 @@
+.socialIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  gap: 10px;
+  padding: 16px;
+  border: 2px solid var(--grey\15);
+  background-color: var(--orange\90);
+  font-size: 24px;
+}

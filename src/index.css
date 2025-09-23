@@ -24,6 +24,7 @@
 .app {
   position: relative;
   margin-top: 254px;
+  padding-bottom: 50px;
   background-color: var(--orange\97);
 }
 
