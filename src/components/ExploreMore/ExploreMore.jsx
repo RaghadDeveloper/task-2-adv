@@ -1,13 +1,13 @@
 import styles from "./ExploreMore.module.css";
-import Title from "../Title/Title";
-import { ExploreTitle } from "../../data/titles";
+import { ExploreHeader } from "../../data/headers";
 import PageCard from "../PageCard/PageCard";
 import { PagesCards } from "../../data/PagesCards";
+import SectionHeader from "../SectionHeader/SectionHeader";
 
 const ExploreMore = () => {
   return (
     <section className={styles.exploreMore}>
-      <Title title={ExploreTitle} />
+      <SectionHeader headerInfo={ExploreHeader} />
 
       <div className={styles.pageCards}>
         {PagesCards.map((card, index) => (

@@ -1,9 +1,9 @@
 import styles from "./Faq.module.css";
-import Title from "../Title/Title";
-import { faqTitle } from "../../data/titles";
+import { faqHeader } from "../../data/headers";
 import FaqCard from "../FaqCard/FaqCard";
 import { faqCards } from "../../data/faqCards";
 import { useState } from "react";
+import SectionHeader from "../SectionHeader/SectionHeader";
 
 const Faq = () => {
   const [open, setOpen] = useState(null);
@@ -13,7 +13,7 @@ const Faq = () => {
 
   return (
     <section className={styles.faq}>
-      <Title title={faqTitle} />
+      <SectionHeader headerInfo={faqHeader} />
 
       <div className={styles.faqRow}>
         <div className={styles.faqCol}>

@@ -1,13 +1,13 @@
 import styles from "./Benefits.module.css";
-import Title from "../Title/Title";
 import BenefitCard from "../BenefitCard/BenefitCard";
-import { benefitsTitle } from "../../data/titles";
+import { benefitsHeader } from "../../data/headers";
 import { benefitsCards } from "../../data/benefitsCards";
+import SectionHeader from "../SectionHeader/SectionHeader";
 
 const Benefits = () => {
   return (
     <section className={styles.benefits}>
-      <Title title={benefitsTitle} />
+      <SectionHeader headerInfo={benefitsHeader} />
 
       <div className={styles.cardsGroup}>
         {benefitsCards.map((card, index) => (

@@ -1,10 +1,10 @@
 import styles from "./Testimonials.module.css";
-import Title from "../Title/Title";
-import { testimonialsTitle } from "../../data/titles";
 import TestimonialCard from "../TestimonialCard/TestimonialCard";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import { testimonialsCards } from "../../data/testimonialsCards";
 import { useEffect, useState } from "react";
+import SectionHeader from "../SectionHeader/SectionHeader";
+import { testimonialsHeader } from "../../data/headers";
 
 const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -54,7 +54,7 @@ const Testimonials = () => {
   if (totalCards <= cardsToShow) {
     return (
       <section className={styles.testimonials}>
-        <Title title={testimonialsTitle} />
+        <SectionHeader headerInfo={testimonialsHeader} />
         <div className={styles.testimonialCards}>
           {testimonialsCards.map((card, index) => (
             <TestimonialCard key={index} card={card} />
@@ -66,7 +66,7 @@ const Testimonials = () => {
 
   return (
     <section className={styles.testimonials}>
-      <Title title={testimonialsTitle} />
+      <SectionHeader headerInfo={testimonialsHeader} />
       <div className={styles.carousel}>
         <span className={styles.icon} onClick={handlePrev}>
           <FaArrowLeft />
