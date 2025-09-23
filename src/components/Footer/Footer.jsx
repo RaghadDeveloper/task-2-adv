@@ -11,7 +11,7 @@ const Footer = () => {
     <footer className={styles.footer}>
       {/* first section */}
       <div>
-        <div>
+        <div className={styles.about}>
           <div className={styles.logo}>
             <img src="/assets/images/logo.png" alt="logo" />
             <h2>Little Learners</h2>
