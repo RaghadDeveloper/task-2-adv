@@ -10,6 +10,10 @@
     line-height: 150%;
     text-decoration: none;
   }
+
+  a:hover {
+    text-decoration: underline;
+  }
 }
 
 .icon {
@@ -21,6 +25,10 @@
   padding: 8px;
   background-color: var(--orange\97);
   border: 2px solid var(--grey\15);
+
+  &:hover {
+    background-color: var(--orange\90);
+  }
 }
 
 .footerLink:last-child {

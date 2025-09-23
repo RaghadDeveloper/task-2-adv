@@ -6,6 +6,11 @@
   border: 2px solid var(--grey\15);
   background-color: var(--orange\90);
   font-size: 24px;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    background-color: var(--orange\95);
+  }
 }
 
 @media (max-width: 1600px) {

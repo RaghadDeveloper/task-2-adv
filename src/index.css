@@ -37,6 +37,25 @@
   background-color: var(--orange\97);
 }
 
+::-webkit-scrollbar {
+  width: 10px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--orange\90);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--orange\75);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orange\65);
+}
+
 @media (max-width: 1600px) {
   .app {
     padding-top: 16px;

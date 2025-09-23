@@ -1,6 +1,7 @@
 .card {
   position: relative;
   margin-top: 39px;
+  transition: transform 0.3s ease-in-out;
 
   img {
     position: absolute;
@@ -10,6 +11,12 @@
     padding: 20px;
     border: 2px solid var(--grey\15);
     border-radius: 12px;
+  }
+
+  /*card hover */
+  &:hover {
+    cursor: pointer;
+    transform: scale(1.05);
   }
 }
 
