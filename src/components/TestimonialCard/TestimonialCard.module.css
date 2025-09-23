@@ -60,11 +60,8 @@
     box-shadow: 4px 4px 0px 1px var(--grey\10);
     padding: 30px;
     min-width: 358px;
-    display: none;
   }
-  .testimonialCard:first-child {
-    display: flex;
-  }
+
   .stars,
   .userName {
     margin-bottom: 20px;
