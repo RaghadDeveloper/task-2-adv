@@ -2,7 +2,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 0 50px 80px 51px;
+  margin: 0 50px 0 51px;
   border: 2px solid var(--grey\15);
   border-radius: 12px;
   overflow: hidden;
@@ -103,9 +103,6 @@
 
 /* responsive design */
 @media (max-width: 1600px) {
-  .navBar {
-    margin-bottom: 60px;
-  }
   .logo {
     padding: 16px 20px;
   }
@@ -127,7 +124,7 @@
 
 @media (max-width: 992px) {
   .navBar {
-    margin: 0 16px 50px 17px;
+    margin: 0 16px 0 17px;
   }
   .menu {
     display: none;
