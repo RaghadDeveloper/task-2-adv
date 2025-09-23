@@ -7,6 +7,9 @@ import { useState } from "react";
 
 const Faq = () => {
   const [open, setOpen] = useState(null);
+  const mid = Math.ceil(faqCards.length / 2);
+  const firstHalf = faqCards.slice(0, mid);
+  const secondHalf = faqCards.slice(mid);
 
   return (
     <section className={styles.faq}>
@@ -14,22 +17,15 @@ const Faq = () => {
 
       <div className={styles.faqRow}>
         <div className={styles.faqCol}>
-          {faqCards.slice(0, Math.ceil(faqCards.length / 2)).map((card) => (
+          {firstHalf?.map((card) => (
             <FaqCard key={card.id} card={card} open={open} setOpen={setOpen} />
           ))}
         </div>
 
         <div className={styles.faqCol}>
-          {faqCards
-            .slice(Math.ceil(faqCards.length / 2), faqCards.length)
-            .map((card) => (
-              <FaqCard
-                key={card.id}
-                card={card}
-                open={open}
-                setOpen={setOpen}
-              />
-            ))}
+          {secondHalf.map((card) => (
+            <FaqCard key={card.id} card={card} open={open} setOpen={setOpen} />
+          ))}
         </div>
       </div>
     </section>

@@ -2,9 +2,11 @@ import { HiArrowRight } from "react-icons/hi";
 import styles from "./PageCard.module.css";
 
 const PageCard = ({ card }) => {
+  const { title, description } = card;
+
   return (
     <div className={styles.pageCard}>
-      <h3>{card.title}</h3>
+      <h3>{title}</h3>
       <div className={styles.line}>
         <span className={styles.circle} />
         {Array.from({ length: 6 }).map((_, index) => (
@@ -14,7 +16,7 @@ const PageCard = ({ card }) => {
         ))}
         <span className={styles.circle} />
       </div>
-      <p>{card.description}</p>
+      <p>{description}</p>
       <button>
         Learn More <HiArrowRight />
       </button>

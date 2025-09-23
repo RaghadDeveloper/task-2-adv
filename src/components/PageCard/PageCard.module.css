@@ -15,6 +15,7 @@
     line-height: 130%;
     text-align: center;
     margin-bottom: 30px;
+    color: var(--grey\10);
   }
 
   p {
@@ -23,6 +24,7 @@
     line-height: 150%;
     text-align: center;
     margin-bottom: 80px;
+    color: var(--grey\30);
   }
   button {
     display: flex;
@@ -40,6 +42,7 @@
     text-align: center;
     width: 100%;
     cursor: pointer;
+    color: var(--grey\20);
   }
 }
 

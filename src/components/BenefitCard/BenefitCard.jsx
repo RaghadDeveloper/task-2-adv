@@ -1,12 +1,14 @@
 import styles from "./BenefitCard.module.css";
 
 const BenefitCard = ({ card }) => {
+  const { icon, title, description } = card;
+
   return (
     <div className={styles.card}>
-      <img src={card?.icon} alt="icon" />
+      <img src={icon} alt="icon" />
       <div className={styles.content}>
-        <h3>{card?.title}</h3>
-        <p>{card?.description}</p>
+        <h3>{title}</h3>
+        <p>{description}</p>
       </div>
     </div>
   );

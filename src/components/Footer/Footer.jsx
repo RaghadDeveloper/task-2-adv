@@ -1,4 +1,3 @@
-import { FaFacebook, FaLinkedin, FaTwitter } from "react-icons/fa6";
 import { footerLinks, socialLinks } from "../../data/footerLinks";
 import { footerPages } from "../../data/footerPages";
 import FooterLink from "../FooterLink/FooterLink";
@@ -16,10 +15,12 @@ const Footer = () => {
             <img src="/assets/images/logo.png" alt="logo" />
             <h2>Little Learners</h2>
           </div>
+
           <p className={styles.desc}>
             We believe in the power of play to foster creativity,
             problem-solving skills, and imagination.
           </p>
+
           <div>
             {footerLinks.map((link, index) => (
               <FooterLink key={index} linkInfo={link} />

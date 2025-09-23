@@ -4,6 +4,14 @@ import { useState } from "react";
 
 const NavBar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const links = [
+    "Home",
+    "About Us",
+    "Academics",
+    "Admissions",
+    "Student Life",
+    "Contact",
+  ];
 
   return (
     <nav className={styles.navBar}>
@@ -14,12 +22,11 @@ const NavBar = () => {
 
       <div className={isOpen ? styles.mobileMenu : styles.menu}>
         <ul>
-          <li className={styles.active}>Home</li>
-          <li>About Us</li>
-          <li>Academics</li>
-          <li>Admissions</li>
-          <li>Student Life</li>
-          <li>Contact</li>
+          {links.map((link) => (
+            <li className={link === "Home" ? styles.active : ""} key={link}>
+              <a href="#">{link}</a>
+            </li>
+          ))}
         </ul>
       </div>
 

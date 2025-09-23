@@ -45,6 +45,7 @@
   font-size: 20px;
   line-height: 150%;
   margin-right: 70px;
+  color: var(--grey\20);
 }
 
 .open .answer {
@@ -75,6 +76,8 @@
   .answer {
     font-size: 16px;
     margin-right: 56px;
+  }
+  .open .answer {
     margin-top: 20px;
     padding-top: 20px;
   }
@@ -90,6 +93,8 @@
   .answer {
     font-size: 16px;
     margin-right: 0;
+  }
+  .open .answer {
     margin-top: 24px;
     padding-top: 24px;
   }

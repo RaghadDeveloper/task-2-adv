@@ -8,6 +8,7 @@ const Benefits = () => {
   return (
     <section className={styles.benefits}>
       <Title title={benefitsTitle} />
+
       <div className={styles.cardsGroup}>
         {benefitsCards.map((card, index) => (
           <BenefitCard key={index} card={card} />

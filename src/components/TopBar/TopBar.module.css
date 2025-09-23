@@ -1,6 +1,6 @@
 .topBar {
   position: relative;
-  margin: 18px 50px 14px 51px;
+  margin: 0px 50px 14px 51px;
   padding: 12px;
   text-align: center;
   background-color: var(--orange\90);
@@ -102,7 +102,6 @@
   }
 
   .topBar {
-    margin-top: 16px;
     padding: 10px;
   }
 
@@ -131,7 +130,7 @@
   }
 
   .topBar {
-    margin: 40px 16px 14px 17px;
+    margin: 0 16px 14px 17px;
   }
 
   .topBar div {
